@@ -1,0 +1,7 @@
+{
+  "name": "Vision Lab",
+  "description": "A powerful AI tool for deep analysis of images and videos using the Gemini 3 Pro model. Extract insights, summarize scenes, and understand complex visual data instantly.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
